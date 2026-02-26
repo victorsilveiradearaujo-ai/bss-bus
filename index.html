@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHATBOT--dc4</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body><!--inicio do corpo do conteúdo-->
+    
+    <img src="brb-mobilidade2.png" id="imagem-fundo" width="100%">
+
+    
+
+<div class="chatbot-widget" id="chatbot-widget">
+    <button
+        id="chatbot-toggle"
+        class="chatbot-toggle"
+        aria-label="abrir chat com docerIA"
+        >
+   🚩
+    </button> 
+
+        <!-- Janela do chat -->
+        <div class="chatbot-window" id="chatbot-window">
+            <header class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">🚌</div>
+                    <div>
+                        <div class="chatbot-title">bss bus</div>
+                        <div class="chatbot-subtitle">Assistente de serviços </div>
+                    </div>
+                </div>
+                <button class="chatbot-close" id="chatbot-close" aria-label="Fechar chat">
+                    ✕
+                </button>
+            </header>
+
+            <div class="chatbot-messages" id="chatbot-messages">
+                <!-- Mensagens do chat serão inseridas aqui -->
+            </div>
+
+            <form class="chatbot-form" id="chatbot-form"> 
+                <input
+                    type="text"
+                    id="chatbot-input"
+                    class="chatbot-input"
+                    placeholder="Digite sua pergunta..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" class="chatbot-send-btn">➤</button>
+            </form>
+        </div>
+    </div>
+
+    <div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+ 
+<a href="dashboard.html">🤖</a>
+
+</body>
+</html>
